@@ -58,7 +58,7 @@ weight_mutate_power     = 0.5
 weight_mutate_rate      = 0.8
 weight_replace_rate     = 0.1
 
-# --- THE MISSING PART THAT CAUSED THE CRASH ---
+
 response_init_mean      = 1.0
 response_init_stdev     = 0.0
 response_max_value      = 30.0
